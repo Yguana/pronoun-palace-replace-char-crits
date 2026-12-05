@@ -1,0 +1,15 @@
+:infant:
+	:intro:
+		:flags:
+			priority
+
+		::
+			OOOOoooooough
+			i'm so green....
+			:flags:
+				character
+
+		::
+			??????
+			:flags:
+				nobody

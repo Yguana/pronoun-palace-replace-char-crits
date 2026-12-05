@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://vp0we1tqu1yk"]
+
+[ext_resource type="PackedScene" uid="uid://b2jgkg7nt20dr" path="res://source/tile/tile_decor.tscn" id="1_2vwir"]
+[ext_resource type="Script" uid="uid://ds3xluao3kyk2" path="res://source/tile/tile_decor/bruise_spots.gd" id="2_sddwp"]
+[ext_resource type="Texture2D" uid="uid://kms5bvr1bpoi" path="res://mods/replace_char_crits_example/arte/tiles/green_overlay.png" id="3_bcelx"]
+[ext_resource type="Texture2D" uid="uid://5rmj76byr2s4" path="res://arte/tiles/wood_tiles_a.png" id="4_lv8bh"]
+
+[node name="BruiseSpots" unique_id=585914715 node_paths=PackedStringArray("sprite") instance=ExtResource("1_2vwir")]
+self_modulate = Color(1, 1, 1, 0)
+script = ExtResource("2_sddwp")
+sprite = NodePath("Mask")
+
+[node name="Mask" type="Sprite2D" parent="." index="0" unique_id=2064045491]
+unique_name_in_owner = true
+clip_children = 1
+texture = ExtResource("3_bcelx")
+hframes = 3
+
+[node name="Overlay" type="Sprite2D" parent="Mask" index="0" unique_id=779379189]
+unique_name_in_owner = true
+modulate = Color(0, 0.7, 0.1049999, 0.42352942)
+texture = ExtResource("4_lv8bh")
+hframes = 10
+vframes = 5
+frame = 35

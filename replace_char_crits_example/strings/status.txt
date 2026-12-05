@@ -1,0 +1,9 @@
+:green:
+	:name:
+		Green
+
+	:description:
+		Dissapears at battle end. Makes your board more Green.
+
+	:flags:
+		 neutral

@@ -1,0 +1,9 @@
+{
+	"id": "replace_char_crits_example",
+	"packs":[
+		{
+			"path":"mod.pck",
+			"override":true
+		}
+	]
+}

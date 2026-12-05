@@ -1,0 +1,20 @@
+:name:
+	Greener{"?" if curse "cursed"}
+
+:description:
+	Converts a tile into a Green Tile. If the tile is already Green, converts it into a crit instead.
+
+:label:
+	Add green{"?" if curse "cursed"}
+
+:charge_characters:
+	g
+
+:max_charge:
+	2
+
+:cursed_description:
+	Just kidding it gives Poison now.
+
+:flags:
+	lexicographer fixed_max_charge

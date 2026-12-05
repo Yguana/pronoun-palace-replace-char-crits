@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://c75qssigau387"]
+
+[ext_resource type="PackedScene" uid="uid://b6aro6o71syk6" path="res://source/battle_unit/character.tscn" id="1_uufio"]
+[ext_resource type="PackedScene" uid="uid://b7bimpcpraraq" path="res://mods/replace_char_crits_example/source/characters/sprites/infant_sprite.tscn" id="2_4arso"]
+[ext_resource type="Script" uid="uid://b74k6i5x40d7i" path="res://mods/replace_char_crits_example/source/characters/infant.gd" id="2_v7vj2"]
+
+[node name="Infant" unique_id=651432652 instance=ExtResource("1_uufio")]
+script = ExtResource("2_v7vj2")
+
+[node name="Sprite" parent="." index="0" unique_id=1639884120 instance=ExtResource("2_4arso")]

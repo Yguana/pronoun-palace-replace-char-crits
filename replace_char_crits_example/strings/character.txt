@@ -1,0 +1,37 @@
+:infant: {inherits :character/default:}
+	:title:
+		Infant
+
+	:name:
+		Someone's kid
+
+	:description:
+		Dangerously green.
+		Gets Green instead of crits
+
+	:spell_title:
+		Greener
+
+	:spell_description:
+		Make it Green
+
+	:info_title:
+		Info
+
+	:info:
+		Normal helth, kinda normal crits
+
+	:sex:
+		{"M" if trans}{"F" not trans}
+
+	:pronouns:
+		he/him
+
+	:height:
+		{"5-1" if trans}{"4-11" not trans}
+
+	:weight:
+		{"72" if trans}{"68" not trans}
+
+	:occupation:
+		N/A

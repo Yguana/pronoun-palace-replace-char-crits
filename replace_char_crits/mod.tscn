@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dqp83yvrh8607"]
+
+[ext_resource type="Script" uid="uid://cgyyba4ll3c1t" path="res://mods/replace_char_crits/mod.gd" id="1_fd8sf"]
+
+[node name="Mod" type="Node2D" unique_id=2070652207]
+script = ExtResource("1_fd8sf")
