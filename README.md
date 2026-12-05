@@ -13,5 +13,5 @@ This mod is meant to be used as a base/dependency to other mods which add a char
 
 # Disclaimer - Possibly Incompatibility
 
-As this mod overrides some core files from the base game, it may result in strange behavior when paired up with other mods. It should work normally with [Xander's framework](https://github.com/Emarald64/pronoun-palace-framework ), but
+As this mod overrides some core files from the base game, it may result in strange behavior when paired up with other mods. It should work normally with [Xander's framework](https://github.com/Emarald64/pronoun-palace-framework ), as specific measures were taken with overrides to make sure of that, but be warned that any override to files such as main.gd from other mods will result in a conflict.
 
